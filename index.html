@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Сергей Гайдайчук — Fullstack и Python-разработчик</title>
+    <meta name="description" content="Веб-сервисы, Telegram-боты, приложения и автоматизация. Проекты, опыт и резюме Сергея Гайдайчука, разработчика из Кемерова." />
+    <link rel="canonical" href="https://blessedtools.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/GolosText-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Сергей Гайдайчук — разработчик" />
+    <meta property="og:description" content="От понятного интерфейса до работающего сервиса. 14 кейсов, профессиональный опыт и резюме." />
+    <meta property="og:url" content="https://blessedtools.github.io/" />
+    <meta property="og:image" content="https://blessedtools.github.io/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Гайдайчук Сергей Евгеньевич","jobTitle":"Fullstack и Python-разработчик","url":"https://blessedtools.github.io/","email":"dev.blessed@yandex.com","sameAs":["https://github.com/BlessedTools","https://t.me/dev_blessed"],"homeLocation":{"@type":"Place","name":"Кемерово"},"knowsAbout":["Python","React","TypeScript","FastAPI","Telegram","Flutter","Rust"]}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержимому</a>
+    <header class="header">
+      <div class="container header-inner">
+        <a class="brand" href="#main" aria-label="Сергей Гайдайчук, начало страницы">SG<span class="brand-mark" aria-hidden="true">.</span></a>
+        <button class="icon-button menu-button" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><i data-lucide="menu"></i></button>
+        <nav id="navigation" aria-label="Основная навигация">
+          <a href="#projects">Проекты</a><a href="#experience">Опыт</a><a href="#about">Обо мне</a><a href="#resume">Резюме</a>
+        </nav>
+        <a class="header-contact" href="https://t.me/dev_blessed" target="_blank" rel="noopener noreferrer"><i data-lucide="send"></i><span>Связаться</span></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="container intro" aria-labelledby="name">
+        <div class="intro-main">
+          <h1 id="name"><span class="name-line"><span>Сергей</span></span> <span class="name-line"><span>Гайдайчук</span></span></h1>
+          <p class="role">Fullstack и Python-разработчик</p>
+          <p class="intro-description">Собираю цифровые продукты целиком: продумываю сценарий, пишу интерфейс и серверную часть, связываю данные и довожу до запуска.</p>
+          <div class="intro-actions"><a class="button primary" href="#projects">Мои проекты<i data-lucide="layers"></i></a><a class="text-action" href="#resume"><i data-lucide="download"></i>Скачать CV</a></div>
+        </div>
+        <aside class="intro-aside" aria-label="Контакты и формат работы">
+          <p class="location">Кемерово, Россия</p><p class="muted">Работаю удалённо</p>
+          <div class="contact-list"><a href="https://t.me/dev_blessed" target="_blank" rel="noopener noreferrer">@dev_blessed</a><a href="mailto:dev.blessed@yandex.com">dev.blessed@yandex.com</a><a href="https://github.com/BlessedTools" target="_blank" rel="noopener noreferrer">GitHub / BlessedTools</a></div>
+          <p class="work-format">Полная занятость<br><span class="muted">Зарплатные ожидания от 100 000 ₽</span></p>
+          <p class="small-note">Веб-сервисы, приложения<br>и автоматизация для бизнеса.</p>
+        </aside>
+      </section>
+      <section class="container projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><h2 id="projects-title">Избранные проекты <span id="total-count" class="heading-count">14</span></h2><p>Собственные продукты<br>и работа для клиентов.</p></div>
+        <div class="project-controls">
+          <div class="filters" aria-label="Категории проектов">
+            <button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="web" aria-pressed="false">Веб</button><button type="button" data-filter="python" aria-pressed="false">Python</button><button type="button" data-filter="apps" aria-pressed="false">Приложения</button><button type="button" data-filter="automation" aria-pressed="false">Автоматизация</button>
+          </div>
+          <label class="search"><i data-lucide="search"></i><span class="sr-only">Поиск проекта или технологии</span><input id="project-search" type="search" placeholder="Проект или технология" autocomplete="off" /></label>
+        </div>
+        <p id="results-status" class="sr-only" role="status" aria-live="polite"></p>
+        <div id="project-grid" class="project-grid"></div>
+        <div id="empty-state" class="empty-state" hidden><p>Таких проектов пока нет.</p><button id="reset-search" class="text-action">Сбросить поиск</button></div>
+        <div class="show-more-row"><button class="button secondary" id="show-all">Все проекты <span>14</span><i data-lucide="plus"></i></button></div>
+        <p class="archive-note">Часть сервисов не имеет открытой публичной версии. Здесь сохранены их задачи, решения и мой вклад. Показ проекта можно обсудить лично.</p>
+      </section>
+      <section class="experience-band" id="experience" aria-labelledby="experience-title">
+        <div class="container experience-layout"><div><h2 id="experience-title">Не только<br>пишу код.</h2><p class="band-intro">Работаю с продуктами, данными и людьми. Умею объяснить сложную задачу и довести её до понятного результата.</p></div>
+          <div class="experience-list">
+            <article><div class="job-heading"><h3>Blessed Projects</h3><span>С 2025 года</span></div><p class="job-role">Независимый разработчик</p><p>Собственные и клиентские проекты: требования, интерфейсы, API, интеграции, выпуск обновлений и поддержка.</p></article>
+            <article><h3>КузГТУ</h3><p class="job-role">Преподаватель кафедры информационной безопасности</p><p>Базы данных, операционные системы, сети и защита информации. Объясняю материал через практические задачи и разбор ошибок.</p></article>
+            <article><h3>ООО «Интегра»</h3><p class="job-role">Администратор баз данных</p><p>Также работал системным администратором в ГБУЗ «Дезинфекционная станция», преподавал информатику в КузТАГиС, проходил стажировки в АСУП и отделе связи «Стройдорэкспорта».</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="container about-section" id="about" aria-labelledby="about-title">
+        <div class="about-heading"><h2 id="about-title">От задачи<br>до результата.</h2><div class="about-story"><p>Мне интересны продукты, за простым действием в которых стоит продуманная логика: бот сохраняет сообщение, парсер собирает таблицу, приложение помогает разобраться с данными.</p><p>Начинаю с вопроса, что должно измениться для пользователя. Показываю рабочий сценарий пораньше, учитываю обратную связь и проверяю не только обычный путь, но и сбои.</p></div></div>
+        <div class="skills-grid">
+          <div><h3>Интерфейсы</h3><p>React, TypeScript, JavaScript, Next.js, Vite, Tailwind CSS, HTML и CSS.</p></div>
+          <div><h3>Сервер и данные</h3><p>Python, FastAPI, Flask, PostgreSQL, SQLite, Redis, SQLAlchemy, Celery. В отдельных проектах — NestJS и C#/.NET.</p></div>
+          <div><h3>Приложения и интеграции</h3><p>Flutter, Dart, Rust, Telegram Mini Apps и боты, локальные языковые модели, платежи и фоновые задачи.</p></div>
+          <div><h3>Качество и запуск</h3><p>Git, Docker, Linux, GitHub Actions, pytest, Vitest, Playwright. Проверки, резервирование и воспроизводимый выпуск.</p></div>
+        </div>
+        <div class="education"><div><h3>Образование</h3><p>КузГТУ, специалитет «Информационная безопасность»<br><span class="muted">С 2023 года, выпуск в 2029 году — план.</span></p><p>КузГТУ, среднее профессиональное образование в области информационных систем<br><span class="muted">2019–2023</span></p></div><div><h3>Языки и коммуникация</h3><p>Русский — родной.<br>Английский — B2, самооценка.</p><a class="inline-link" href="https://belovokyzgty.ru/konferentsiya-innovatsii-v-tehnologiyah-i-obrazovanii-2/" target="_blank" rel="noopener noreferrer">Выступление на конференции<i data-lucide="external-link"></i></a></div></div>
+      </section>
+      <section class="resume-band" id="resume" aria-labelledby="resume-title"><div class="container resume-layout"><div><h2 id="resume-title">Резюме с собой.</h2><p>Две версии под разные роли.</p></div><div class="resume-downloads"><a href="/cv/Sergey_Gaydaychuk_Fullstack_CV.pdf" download><span><strong>Fullstack-разработчик</strong><small>PDF · 2 страницы</small></span><i data-lucide="download"></i></a><a href="/cv/Sergey_Gaydaychuk_Python_CV.pdf" download><span><strong>Python-разработчик</strong><small>PDF · 2 страницы</small></span><i data-lucide="download"></i></a></div></div></section>
+      <section class="container contact-section" id="contact"><h2>Давайте<br>обсудим задачу.</h2><div class="contact-bottom"><a class="contact-big" href="https://t.me/dev_blessed" target="_blank" rel="noopener noreferrer">@dev_blessed<i data-lucide="send"></i></a><div class="email-row"><a href="mailto:dev.blessed@yandex.com">dev.blessed@yandex.com</a><button class="icon-button" id="copy-email" title="Скопировать email" aria-label="Скопировать email"><i data-lucide="copy"></i></button></div><span id="copy-status" role="status" aria-live="polite"></span></div></section>
+    </main>
+    <footer class="container footer"><span>© 2026 Сергей Гайдайчук</span><a href="https://github.com/BlessedTools/blessedtools.github.io" target="_blank" rel="noopener noreferrer">Исходный код сайта<i data-lucide="github"></i></a><a href="#main">В начало<i data-lucide="chevron-up"></i></a></footer>
+    <dialog id="project-dialog" aria-labelledby="case-title"><div class="dialog-toolbar"><span>Кейс проекта</span><button class="icon-button" id="close-dialog" aria-label="Закрыть проект" title="Закрыть"><i data-lucide="x"></i></button></div><div id="case-content"></div></dialog>
+    <noscript><div class="container noscript"><p>Полные резюме доступны без JavaScript.</p><a href="/cv/Sergey_Gaydaychuk_Fullstack_CV.pdf">Fullstack CV</a><a href="/cv/Sergey_Gaydaychuk_Python_CV.pdf">Python CV</a></div></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

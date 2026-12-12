@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blessedtools.github.io/sitemap.xml
